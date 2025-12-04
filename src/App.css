@@ -1,0 +1,56 @@
+
+
+/* Umumiy sozlamalar */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+#root {
+  width: 100%;
+}
+
+/* H1 uslubi */
+h1 {
+  margin-bottom: 10px;
+  font-size: 40px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* H3 uslubi */
+h3 {
+  margin: 5px 0;
+  font-weight: 500;
+  font-size: 22px;
+}
+
+/* Bananas matni uchun (h1) */
+h1 + h1 {
+  font-size: 32px;
+  color: #ffe761;
+  text-shadow: 0 0 12px rgba(255, 231, 97, 0.7);
+  margin-top: 15px;
+}
+
+/* Rasm uslubi */
+img {
+  width: 120px;
+  margin: 15px;
+  transition: 0.3s;
+  filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
+}
+
+img:hover {
+  transform: scale(1.15) rotate(5deg);
+  filter: drop-shadow(0 0 15px rgb(255,255,255));
+}
